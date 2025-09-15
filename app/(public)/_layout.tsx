@@ -6,7 +6,7 @@ export default function PublicLayout() {
       <Stack.Screen
         name="welcome"
         options={{
-          title: "Welcome",
+          title: "Kaif cant ride a bike.",
           headerTransparent: true,
         }}
       />
